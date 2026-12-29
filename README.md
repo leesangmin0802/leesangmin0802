@@ -32,11 +32,11 @@
 <a href="https://www.credly.com/badges/f45891d6-6650-4ef0-ab4e-da97ede12a7d/public_url">
   <img src="badge/networking-basics.png" width="120" alt="Credly Digital Badge" />
 </a>
+<a href="https://www.credly.com/badges/9d0d083c-9338-447e-b52c-38cc161befd9/public_url">
+  <img src="badge/operating-systems-basics.png" width="120" alt="Credly Digital Badge" />
+</a>
 <a href="https://www.credly.com/badges/3feb443e-85a7-4072-9e1b-6da6f0e3aea0/public_url">
   <img src="badge/introduction-to-modern-ai.png" width="120" alt="Credly Digital Badge" />
-</a>
-<a href="https://www.credly.com/badges/9d0d083c-9338-447e-b52c-38cc161befd9/public_url">
-  <img src="badge/boperating-systems-basics.png" width="120" alt="Credly Digital Badge" />
 </a>
 
 ## 기술
