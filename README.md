@@ -36,7 +36,7 @@
   <img src="badge/introduction-to-modern-ai.png" width="120" alt="Credly Digital Badge" />
 </a>
 <a href="https://www.credly.com/badges/9d0d083c-9338-447e-b52c-38cc161befd9/public_url">
-  <img src="boperating-systems-basics.png" width="120" alt="Credly Digital Badge" />
+  <img src="badge/boperating-systems-basics.png" width="120" alt="Credly Digital Badge" />
 </a>
 
 ## 기술
