@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="184" viewBox="0 0 820 184" role="img" aria-labelledby="title desc">
+  <title id="title">Sky Glider</title>
+  <desc id="desc">A small pastel paper plane glides along a smooth looping path with a fading mint trail.</desc>
+  <defs>
+    <linearGradient id="wing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E5FAFF"/>
+      <stop offset=".56" stop-color="#A9E7E6"/>
+      <stop offset="1" stop-color="#6FA8D8"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" x2="1" y1="1" y2="0">
+      <stop stop-color="#7784C9"/>
+      <stop offset="1" stop-color="#AAD8F4"/>
+    </linearGradient>
+    <path id="flight" d="M 80 97 C 80 48 177 22 310 40 C 440 58 556 135 671 117 C 747 105 771 61 725 38 C 655 2 533 58 429 103 C 284 165 80 158 80 97 Z"/>
+  </defs>
+  <g fill="#83A8C9">
+    <circle cx="54" cy="42" r="1.4" opacity=".6"/>
+    <circle cx="160" cy="145" r="1.3" opacity=".4"/>
+    <circle cx="345" cy="20" r="1.2" opacity=".65"/>
+    <circle cx="545" cy="153" r="1.4" opacity=".6"/>
+    <circle cx="798" cy="102" r="1.3" opacity=".45"/>
+    <circle cx="769" cy="25" r="1.4" opacity=".55"/>
+  </g>
+  <g fill="none" stroke="#91BDD0" stroke-linecap="round" stroke-width="1.2">
+    <path d="M 120 25 v8 M 116 29 h8" opacity=".58">
+      <animate attributeName="opacity" values=".35;.8;.35" dur="4.8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 475 24 v6 M 472 27 h6" opacity=".5">
+      <animate attributeName="opacity" values=".55;.3;.55" dur="3.8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 740 145 v10 M 735 150 h10" opacity=".65">
+      <animate attributeName="opacity" values=".3;.78;.3" dur="4.3s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <!-- Multiple tapered dashes follow the same path at the same rate. -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 80 97 C 80 48 177 22 310 40 C 440 58 556 135 671 117 C 747 105 771 61 725 38 C 655 2 533 58 429 103 C 284 165 80 158 80 97 Z" stroke="#6EAAD1" stroke-width="1" stroke-dasharray="58.064 1393.527" stroke-dashoffset="217.739" opacity=".21">
+      <animate attributeName="stroke-dashoffset" from="217.739" to="-1233.852" dur="5.8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 80 97 C 80 48 177 22 310 40 C 440 58 556 135 671 117 C 747 105 771 61 725 38 C 655 2 533 58 429 103 C 284 165 80 158 80 97 Z" stroke="#81C1D4" stroke-width="1.5" stroke-dasharray="72.580 1379.011" stroke-dashoffset="159.675" opacity=".42">
+      <animate attributeName="stroke-dashoffset" from="159.675" to="-1291.916" dur="5.8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 80 97 C 80 48 177 22 310 40 C 440 58 556 135 671 117 C 747 105 771 61 725 38 C 655 2 533 58 429 103 C 284 165 80 158 80 97 Z" stroke="#8DDDD3" stroke-width="2.1" stroke-dasharray="72.580 1379.011" stroke-dashoffset="87.095" opacity=".75">
+      <animate attributeName="stroke-dashoffset" from="87.095" to="-1364.495" dur="5.8s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g transform="translate(80 97)">
+    <g>
+      <animateMotion path="M 0 0 C 0 -49 97 -75 230 -57 C 360 -39 476 38 591 20 C 667 8 691 -36 645 -59 C 575 -95 453 -39 349 6 C 204 68 0 61 0 0 Z" dur="5.8s" calcMode="paced" rotate="auto" repeatCount="indefinite"/>
+      <g stroke-linejoin="round" transform="scale(.9)">
+        <path d="M -20 -15 L 31 0 L -13 15 L -8 2 Z" fill="url(#wing)" stroke="#6E9DBF" stroke-width=".9"/>
+        <path d="M -20 -15 L -8 2 L 31 0 L -13 6 Z" fill="#D9F8F3" stroke="#84BCC8" stroke-width=".6"/>
+        <path d="M -8 2 L -2 11 L 31 0 Z" fill="url(#fold)" stroke="#778FB9" stroke-width=".8"/>
+        <path d="M -4 4 L -13 15 L -2 11" fill="#819CCF" stroke="#7185B5" stroke-width=".6"/>
+        <path d="M -17 -13 L 26 -1" stroke="#E9FFFF" stroke-width="1.2" stroke-linecap="round" opacity=".85"/>
+      </g>
+    </g>
+  </g>
+</svg>
