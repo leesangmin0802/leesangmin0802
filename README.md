@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="/assets/little-orbiter.gif" width="100%" alt="Animation">
+</p>
 
 <div align="center">
 
