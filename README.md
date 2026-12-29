@@ -1,8 +1,8 @@
-<p align="center">
-  <img src="/assets/little-orbiter.gif" width="100%" alt="Animation">
-</p>
-
 <div align="center">
+  <img src="/assets/sky-glider.svg" width="100%" />
+</div>
+
+
 
 # 이상민 | SANGMIN LEE
 
@@ -11,8 +11,6 @@
 ![Korea](https://img.shields.io/badge/Republic%20of%20Korea-003478?style=flat-square)
 
 </div>
-
----
 
 ## 소개
 
